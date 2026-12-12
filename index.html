@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ARC MOTOR — Premium Automotive Experience</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="stage">
+
+  <div class="topline">
+    <div class="brand"><span></span>ARC MOTOR</div>
+    <div class="kicker">A smarter way to move</div>
+  </div>
+
+  <section class="intro">
+    <div>
+      <div class="kicker">Mobile product concept / 2026</div>
+      <h1>Find the car.<br><em>Feel the drive.</em></h1>
+    </div>
+    <p>A considered car-buying experience, from discovering the right machine to booking a real-world test drive.</p>
+  </section>
+
+  <section class="phones">
+
+    <!-- PHONE 01 / SPLASH -->
+
+    <div class="phone-wrap">
+      <div class="phone">
+        <div class="status">
+          <span>9:41</span>
+          <span class="signals">●●● ▰</span>
+        </div>
+
+        <div class="screen splash">
+          <div class="splash-photo"></div>
+
+          <div class="splash-head">
+            <div class="logo">ARC <small>/ MOTOR</small></div>
+            <div class="round-icon">↗</div>
+          </div>
+
+          <div class="splash-copy">
+            <div class="eyebrow">A better kind of car search</div>
+            <h2>YOUR NEXT<br><span>DRIVE</span><br>STARTS HERE.</h2>
+            <p>Exceptional cars, clear details and a buying journey that puts you in control.</p>
+            <button class="start" onclick="notify('Welcome to ARC MOTOR')">
+              <span>Explore the collection</span>
+              <span>↗</span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="phone-caption">01 / First impression</div>
+    </div>
+
+    <!-- PHONE 02 / DISCOVER -->
+
+    <div class="phone-wrap">
+      <div class="phone">
+        <div class="status">
+          <span>9:41</span>
+          <span class="signals">●●● ▰</span>
+        </div>
+
+        <div class="screen home">
+
+          <div class="greeting">
+            <div class="user">
+              <div class="avatar"></div>
+              <div>
+                <strong>Good afternoon, Alex</strong>
+                <small>Discover cars around you</small>
+              </div>
+            </div>
+            <button class="bell" onclick="notify('You are all caught up')">♧</button>
+          </div>
+
+          <h2>Make room for<br><span>something great.</span></h2>
+
+          <label class="search">
+            <span>⌕</span>
+            <input id="search" placeholder="Search make, model or keyword" oninput="filterCars()">
+            <span>☷</span>
+          </label>
+
+          <div class="filters">
+            <button class="chip active" onclick="setFilter('All',this)">All cars</button>
+            <button class="chip" onclick="setFilter('Electric',this)">Electric</button>
+            <button class="chip" onclick="setFilter('SUV',this)">SUV</button>
+            <button class="chip" onclick="setFilter('Sport',this)">Sport</button>
+          </div>
+
+          <div class="feature">
+            <div class="eyebrow">ARC intelligence / curated for you</div>
+            <h3>The right car is closer than you think.</h3>
+            <p>Shortlisted around your taste and budget.</p>
+            <button onclick="notify('Your personal shortlist is ready')">View your shortlist ↗</button>
+          </div>
+
+          <div class="section-head">
+            <strong>Picked for you</strong>
+            <a href="#" onclick="notify('Showing all available cars');return false">VIEW ALL ↗</a>
+          </div>
+
+          <div id="car-list">
+
+            <div class="car-card" data-type="Electric" data-name="Porsche Taycan 4S">
+              <img class="car-img" src="https://images.unsplash.com/photo-1611859266238-4b98091d9d9b?q=80&w=400&auto=format&fit=crop" alt="Porsche Taycan">
+              <div class="car-info">
+                <strong>Porsche Taycan 4S</strong>
+                <small>2024 · Electric · 8,200 mi</small>
+                <span class="car-meta">Excellent condition</span>
+              </div>
+              <div class="price">$92,400</div>
+            </div>
+
+            <div class="car-card" data-type="SUV" data-name="Range Rover Sport">
+              <img class="car-img" src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?q=80&w=400&auto=format&fit=crop" alt="Range Rover Sport">
+              <div class="car-info">
+                <strong>Range Rover Sport</strong>
+                <small>2023 · Hybrid · 12,400 mi</small>
+                <span class="car-meta">Verified listing</span>
+              </div>
+              <div class="price">$78,900</div>
+            </div>
+
+            <div class="car-card" data-type="Sport" data-name="Porsche 911 Carrera">
+              <img class="car-img" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=400&auto=format&fit=crop" alt="Porsche 911">
+              <div class="car-info">
+                <strong>Porsche 911 Carrera</strong>
+                <small>2022 · Petrol · 9,100 mi</small>
+                <span class="car-meta">Full service history</span>
+              </div>
+              <div class="price">$114,000</div>
+            </div>
+
+          </div>
+
+          <div class="nav">
+            <button class="active">⌂<small>Explore</small></button>
+            <button onclick="notify('Saved cars')">♡<small>Saved</small></button>
+            <button onclick="notify('Compare cars')">⇄<small>Compare</small></button>
+            <button onclick="notify('Your profile')">◎<small>Profile</small></button>
+          </div>
+
+          <div class="toast"></div>
+        </div>
+      </div>
+      <div class="phone-caption">02 / Discover</div>
+    </div>
+
+    <!-- PHONE 03 / DETAILS -->
+
+    <div class="phone-wrap">
+      <div class="phone">
+        <div class="status">
+          <span>9:41</span>
+          <span class="signals">●●● ▰</span>
+        </div>
+
+        <div class="screen detail">
+
+          <div class="car-hero">
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=85&w=900&auto=format&fit=crop" alt="Porsche 911 Carrera">
+
+            <div class="hero-actions">
+              <button onclick="notify('Back to discovery')">←</button>
+              <button id="fav" onclick="toggleFav()">♡</button>
+            </div>
+
+            <div class="hero-label">
+              <small>ARC VERIFIED / 0148</small>
+              <h2>911 CARRERA</h2>
+              <p>2022 · 9,100 miles · PDK</p>
+            </div>
+          </div>
+
+          <div class="detail-body">
+
+            <div class="specs">
+              <div class="spec"><b>379 hp</b><span>Power</span></div>
+              <div class="spec"><b>3.8 sec</b><span>0-60 mph</span></div>
+              <div class="spec"><b>Automatic</b><span>Transmission</span></div>
+            </div>
+
+            <div class="block-title">Choose a test-drive date</div>
+
+            <div class="date-row">
+              <button class="date" onclick="choose(this)"><span>THU</span><b>19</b></button>
+              <button class="date selected" onclick="choose(this)"><span>FRI</span><b>20</b></button>
+              <button class="date" onclick="choose(this)"><span>SAT</span><b>21</b></button>
+              <button class="date" onclick="choose(this)"><span>SUN</span><b>22</b></button>
+            </div>
+
+            <div class="block-title">Available time</div>
+
+            <div class="times">
+              <button class="time" onclick="choose(this)">10:30 AM</button>
+              <button class="time selected" onclick="choose(this)">1:00 PM</button>
+              <button class="time" onclick="choose(this)">3:30 PM</button>
+            </div>
+
+            <div class="block-title">Where would you like to meet?</div>
+
+            <div class="location">
+              <button class="loc selected" onclick="choose(this)">
+                <b>ARC Studio</b>Downtown
+              </button>
+              <button class="loc" onclick="choose(this)">
+                <b>Home visit</b>Your address
+              </button>
+              <button class="loc" onclick="choose(this)">
+                <b>Partner hub</b>Westside
+              </button>
+            </div>
+
+          </div>
+
+          <div class="checkout">
+            <div>
+              <small>Vehicle price</small>
+              <strong>$114,000</strong>
+            </div>
+            <button class="book" onclick="notify('Test drive request prepared')">Book a test drive ↗</button>
+          </div>
+
+          <div class="toast"></div>
+        </div>
+      </div>
+      <div class="phone-caption">03 / Make it yours</div>
+    </div>
+
+  </section>
+
+  <!-- THREE COLUMN FOOTER -->
+
+  <footer class="realm-footer">
+
+    <div class="footer-project">
+      <span class="footer-name">ARC MOTOR</span>
+      <span class="footer-label">AUTOMOTIVE EXPERIENCE</span>
+    </div>
+
+    <div class="footer-credit">
+      DESIGNED &amp; DEVELOPED BY
+      <span class="footer-author">SINA REZAEI</span>
+    </div>
+
+    <div class="footer-brands">
+      <a href="https://starvixdev.github.io/" target="_blank" rel="noopener noreferrer">STARVIXDEV</a>
+      <span class="footer-divider">✦</span>
+      <a href="https://starvixhub.github.io/" target="_blank" rel="noopener noreferrer">STARVIXHUB</a>
+    </div>
+
+  </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
