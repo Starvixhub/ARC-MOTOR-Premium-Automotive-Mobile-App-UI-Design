@@ -1,3 +1,5 @@
+<p align="center"> <img src="ARC-MOTOR-Premium-Automotive-Mobile-App-UI-Design.png" alt="ARC MOTOR | Premium Automotive Mobile App UI Design" width="100%"> </p>
+
 # ARC MOTOR | Premium Automotive Mobile App UI Design
 
 **A premium automotive mobile experience designed to simplify car discovery, vehicle exploration, and real-world test-drive booking.**
@@ -9,8 +11,6 @@ Designed as a premium mobile automotive experience, the project combines elegant
 Rather than following a conventional automotive marketplace layout, ARC MOTOR focuses on simplicity, personalization, and a refined browsing experience.
 
 The result is a sophisticated digital automotive platform that connects vehicle discovery with real-world driving experiences.
-
-\<p align="center">   \<img src="ARC-MOTOR-01.jpg" alt="ARC MOTOR | Premium Automotive Mobile App UI Design" width="100%"> \</p>
 
 ## ✨ Features
 
