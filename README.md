@@ -127,13 +127,13 @@ See the [LICENSE](https://github.com/Starvixhub/ARC-MOTOR-Premium-Automotive-Mob
 
 ## Design & Development
 
-**STARVIX** | **StarvixHub**
+**STARVIXDEV** | **StarvixHub**
 
 Designed & Developed by **Sina Rezaei**.
 
 - 🌐 [StarvixDev](https://starvixdev.github.io/)
 - 🚀 [StarvixHub](https://starvixhub.github.io/)
 
-Part of the Starvix creative development collection.
+Part of the StarvixHub creative development collection.
 
 © 2026 Sina Rezaei. All rights reserved.
